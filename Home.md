@@ -4,3 +4,4 @@ Welcome to the Coho wiki!
 - [Answering a bunch of why's](answering-a-bunch-of-why's)
 - [Getting Started with the repo](Development-Getting-Started-with-the-repo)
 - [Localization](localization)
+- [Service Worker](service-worker)
