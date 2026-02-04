@@ -5,3 +5,4 @@ Welcome to the Coho wiki!
 - [Getting Started with the repo](Development-Getting-Started-with-the-repo)
 - [Localization](localization)
 - [Service Worker](service-worker)
+- [Technical Architecture](technical-architecture)
